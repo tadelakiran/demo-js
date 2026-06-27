@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+        function sum(){
+          let a =   document.getElementById("a").valueAsNumber;
+          let b =  document.getElementById("b").valueAsNumber;
+
+          let ans = (a) + (b);
+          document.getElementById("result").value = ans;
+        }
+    </script>
+</head>
+<body>
+    <label for="">Enter number a : </label>
+    <input type="number" id="a">
+    <br>
+    <br>
+    <label for="">Enter number b : </label>
+    <input type="number" id="b">
+
+    <button onclick="sum()">ADD</button>
+    <br><br>
+    <label for="">Result</label>
+    <input type="number" id="result" readonly>
+</body>
+</html>
